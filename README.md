@@ -1,7 +1,7 @@
 <a href="https://pedroduke.dev">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="img/hero-dark.svg">
-    <img src="img/hero-light.svg" width="100%" alt="pedro@github ~ % whoami. Software Engineer. Frontends, LLM pipelines and tools for AI agents. I'm Pedro, a software engineer in Gdańsk with 7+ years across product frontends, backend services, cloud infrastructure and LLM pipelines. Open to work.">
+    <img src="img/hero-light.svg" width="100%" alt="pedro@github ~ % whoami. Software Engineer. Frontends, LLM pipelines and tools for AI agents. I'm Pedro, a software engineer with 7+ years across product frontends, backend services, cloud infrastructure and LLM pipelines. Open to remote work.">
   </picture>
 </a>
 
