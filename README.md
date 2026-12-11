@@ -1,22 +1,35 @@
-```console
-pedro@github ~ % whoami
-Software engineer in Gdańsk. 7+ years building web products end to end:
-React and Next.js frontends, Node.js services, cloud infra and LLM pipelines.
+<a href="https://pedroduke.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/hero-dark.svg">
+    <img src="img/hero-light.svg" width="100%" alt="pedro@github ~ % whoami. Software Engineer. Frontends, LLM pipelines and tools for AI agents. I'm Pedro, a software engineer in Gdańsk with 7+ years across product frontends, backend services, cloud infrastructure and LLM pipelines. Open to work.">
+  </picture>
+</a>
 
-pedro@github ~ % ls ~/projects
-```
+<br>
 
-**[Drover](https://pedroduke.dev/projects/drover)**: a desktop workspace for coding agents. Run Claude Code, Codex and others side by side, let them drive the app, and keep CI, reviews and PRs one click away. Tauri, Rust, React.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/s-projects-dark.png">
+  <img src="img/s-projects-light.png" width="100%" alt="ls ./projects">
+</picture>
 
-**[ColorBook](https://www.colorbook.online/)**: Pantone TCX color finder, palette generator and swatch checker, on the [web](https://www.colorbook.online/), as a [Chrome extension](https://chromewebstore.google.com/detail/colorbook/lllficopkmdkahnoimfhmbdgdbkhcclp) and on [npm](https://www.npmjs.com/package/pantone-tcx) ([pantone-tcx](https://github.com/pedroduke/pantone-tcx)).
+<p>
+  <a href="https://pedroduke.dev/projects/drover"><picture><source media="(prefers-color-scheme: dark)" srcset="img/c-drover-dark.png"><img src="img/c-drover-light.png" width="49%" alt="Drover: an agent-first desktop workspace for running coding agents side by side. Work in progress. Tauri 2, Rust, React, TypeScript."></picture></a>
+  <a href="https://pedroduke.dev/projects/airhelp-newsfeed"><picture><source media="(prefers-color-scheme: dark)" srcset="img/c-newsfeed-dark.png"><img src="img/c-newsfeed-light.png" width="49%" alt="AirHelp Newsfeed: an AI pipeline that turns flight-disruption news into published, multilingual articles. Live."></picture></a>
+  <a href="https://www.colorbook.online/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/c-colorbook-dark.png"><img src="img/c-colorbook-light.png" width="49%" alt="ColorBook: Pantone TCX color finder, palette generator and swatch checker on the web, Chrome and npm. Live."></picture></a>
+  <a href="https://github.com/pedroduke/sanity-nextjs-cloudflare-starter"><picture><source media="(prefers-color-scheme: dark)" srcset="img/c-starter-dark.png"><img src="img/c-starter-light.png" width="49%" alt="Sanity, Next.js and Cloudflare starter for content-first sites on the edge. Open source."></picture></a>
+</p>
 
-**[Sanity × Next.js × Cloudflare starter](https://github.com/pedroduke/sanity-nextjs-cloudflare-starter)**: an open-source starter for content-first sites on the edge. There's also a [multilingual edition](https://github.com/pedroduke/sanity-nextjs-cloudflare-i18n-starter) with localized routes and hreflang.
+<sub>Also: <a href="https://github.com/pedroduke/sanity-nextjs-cloudflare-i18n-starter">i18n starter</a> · <a href="https://www.npmjs.com/package/pantone-tcx">pantone-tcx on npm</a> · <a href="https://chromewebstore.google.com/detail/colorbook/lllficopkmdkahnoimfhmbdgdbkhcclp">ColorBook for Chrome</a> · <a href="https://github.com/pedroduke/website-builder-saas">Aura</a> · <a href="https://github.com/pedroduke/ai-pdf-saas">Pluma</a></sub>
 
-**[AirHelp Newsfeed](https://pedroduke.dev/projects/airhelp-newsfeed)**: at AirHelp I led the AI pipeline that turns flight-disruption news into published, multilingual articles (TypeScript, Kubernetes, Langfuse).
+<br><br>
 
-```console
-pedro@github ~ % cat stack.txt
-TypeScript · React · Next.js · Node.js · PostgreSQL · AWS · Terraform · Kubernetes · Cloudflare · LLMOps
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/s-more-dark.png">
+  <img src="img/s-more-light.png" width="100%" alt="open pedroduke.dev">
+</picture>
 
-More at **[pedroduke.dev](https://pedroduke.dev)** · [LinkedIn](https://linkedin.com/in/pedroduke)
+<p>
+  <a href="https://pedroduke.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="img/b-site-dark.png"><img src="img/b-site-light.png" height="44" alt="Open portfolio"></picture></a>
+  <a href="https://linkedin.com/in/pedroduke"><picture><source media="(prefers-color-scheme: dark)" srcset="img/b-li-dark.png"><img src="img/b-li-light.png" height="44" alt="LinkedIn"></picture></a>
+  <a href="https://pedroduke.dev/pedro_duque_cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="img/b-cv-dark.png"><img src="img/b-cv-light.png" height="44" alt="Download CV (pdf)"></picture></a>
+</p>
