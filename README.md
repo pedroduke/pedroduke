@@ -15,7 +15,7 @@
 <p>
   <a href="https://pedroduke.dev/projects/drover"><picture><source media="(prefers-color-scheme: dark)" srcset="img/c-drover-dark.png"><img src="img/c-drover-light.png" width="49%" alt="Drover: an agent-first desktop workspace for running coding agents side by side. Work in progress. Tauri 2, Rust, React, TypeScript."></picture></a>
   <a href="https://pedroduke.dev/projects/airhelp-newsfeed"><picture><source media="(prefers-color-scheme: dark)" srcset="img/c-newsfeed-dark.png"><img src="img/c-newsfeed-light.png" width="49%" alt="AirHelp Newsfeed: an AI pipeline that turns flight-disruption news into published, multilingual articles. Live."></picture></a>
-  <a href="https://www.colorbook.online/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/c-colorbook-dark.png"><img src="img/c-colorbook-light.png" width="49%" alt="ColorBook: Pantone TCX color finder, palette generator and swatch checker on the web, Chrome and npm. Live."></picture></a>
+  <a href="https://www.colorbook.online/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/c-colorbook-v2-dark.png"><img src="img/c-colorbook-v2-light.png" width="49%" alt="ColorBook: Pantone TCX color finder, palette generator and swatch checker on the web, Chrome and npm. The website is private, demo on request."></picture></a>
   <a href="https://github.com/pedroduke/sanity-nextjs-cloudflare-starter"><picture><source media="(prefers-color-scheme: dark)" srcset="img/c-starter-dark.png"><img src="img/c-starter-light.png" width="49%" alt="Sanity × Next.js starter: content-first sites on Cloudflare’s edge, plus a multilingual edition. Open source."></picture></a>
 </p>
 
